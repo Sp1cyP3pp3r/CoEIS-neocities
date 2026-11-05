@@ -410,12 +410,22 @@ aside {
   overflow-y: auto;
   position: fixed;
 
+  top: var(--body-padding-block);
+  right: calc(
+    max(0px, (100vw - var(--body-width)) / 2) + var(--body-padding-inline)
+  );
+  bottom: 0;                 
+  margin-block-start: 0;    
+  padding-block-start: 0;
+  
+/*
   margin-block-start: calc(
     var(--body-padding-block) * -1 * var(--aside-negative-margin, 1)
   );
   padding-block-start: calc(
     var(--body-padding-block) * 1 * var(--aside-negative-margin, 1)
   );
+  */
 
   &::-webkit-scrollbar {
     display: none;
