@@ -225,7 +225,7 @@ body {
   min-height: calc(100vh - var(--body-padding-block) * 1);
   width: var(--body-width);
   max-width: var(--vp-width);
-  margin-inline: var(--margin-inline, none);
+  margin-inline: var(--margin-inline, 0);
 
   padding-block-start: var(--body-padding-block);
   padding-inline: var(--body-padding-inline);
