@@ -1,950 +1,123 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <link rel="icon" href="assets/favicon.ico" />
-
-    <!-- Styles -->
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/reset.css" />
     <link rel="stylesheet" href="styles/style.css" />
-    <link rel="stylesheet" href="styles/mainpage.css" />
-    <link rel="stylesheet" href="styles/comments.css" />
 
-    <!-- Installing JQuery & other scripts -->
-
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="scripts/main.js"></script>
-    <script src="scripts/mainpage.js"></script>
-
-    <title>Сборник Бесконечно Интересных Штук</title>
+    <!-- JQuery -->
+    <script
+      src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      defer
+    ></script>
+    <script src="scripts/main.js" defer></script>
   </head>
 
   <body>
     <header>
-      <a href="index.html">
-        <img src="assets/logo_rus.svg" alt="" />
-        <h1>Сборник Бесконечно Интересных Штук</h1>
+      <a class="logo" href="https://sp1cyp3pp3r.neocities.org/">
+        <img
+          src="assets/logo.png"
+          alt="logo of the website featuring cd disk"
+        />
+        <span>
+          <span class="initial-letter">C</span>ollection of
+          <span class="initial-letter">E</span>ndlessly
+          <span class="initial-letter">I</span>nteresting
+          <span class="initial-letter">S</span>tuff
+        </span>
       </a>
-      <nav>
+      <nav class="site-navigation">
         <ul>
           <li>
-            <a href="index.html"> Home </a>
+            <a href="index.html">
+              <span> home </span>
+            </a>
           </li>
           <li>
-            <a href="qna"> Q&A </a>
+            <a href="about.html">
+              <span> about </span>
+            </a>
           </li>
           <li>
-            <a href="projects"> Projects </a>
+            <a href="gallery.html">
+              <span> art </span>
+            </a>
           </li>
           <li>
-            <a href="about"> About </a>
-          </li>
-          <li>
-            <a href="gnosis"> Path to Gnosis </a>
-          </li>
-          <li>
-            <a href="stm-sheet"> Character Sheet </a>
+            <a href="stuff.html">
+              <span> stuff </span>
+            </a>
           </li>
         </ul>
       </nav>
     </header>
-    <main>
-      <article>
-        <h2 hidden="until-found">Mainpage</h2>
-        <section id="welcome">
-          <hgroup>
-            <h3>Добро Пожаловать</h3>
-            <p>в Сборник Бесконечно Интересных Штук</p>
-          </hgroup>
-        </section>
-        <section id="about">
-          <h3 hidden="until-found">About</h3>
-          <p>
-            Сайт Sp1cyP3pp3r'а
-          </p>
-          <p>
-            Мидималистичный транс-флэт нео-брутализм
-          </p>
-        </section>
-        <figure class="callout attention frosted-glass">
-          <h3>Work in Progress</h3>
-          <figcaption>
-            <p>
-              <span class="stamp">
-                <strong>
-                  Progress is <a href="perpetual-sadness.html">perpetual</a>
-                </strong>
-              </span>
-              Это третья итерация сайта находится в незаконченном состоянии.
-              Большинство ссылок ведут на страницы-заготовки или вовсе не
-              работают.
-            </p>
-          </figcaption>
-        </figure>
-        <!--
-        <section id="news">
-          <h3>News!</h3>
-          <ul>
-            <li>
-              <article>
-                <h4>GMTK Game Jam 2026</h4>
-                <img
-                  src="https://placehold.co/350x200/83f3b2/FFF?text=gmtk"
-                  alt=""
-                />
-
-                <p>
-                  I will participate in 2026 GMTK game jam. I previously
-                  participated in GMTK game jam in 2024, with the game
-                  <a href="">Box: the Power of Scaling</a>.
-                </p>
-                <p>
-                  I also tried to partecipate in 2025, but couldn't manage the
-                  scale and idea of the project.
-                </p>
-              </article>
-            </li>
-            <li>
-              <article>
-                <h4>GMTK Game Jam 2025</h4>
-                <img
-                  src="https://placehold.co/350x200/f35af2/FFF?text=gmtk"
-                  alt=""
-                />
-
-                <p>
-                  I will participate in 2025 GMTK game jam. I previously
-                  participated in GMTK game jam in 2024, with the game
-                  <a href="">Box: the Power of Scaling</a>.
-                </p>
-              </article>
-            </li>
-            <li>
-              <article>
-                <h4>GMTK Game Jam 2025</h4>
-                <img
-                  src="https://placehold.co/350x200/d3d3b2/FFF?text=gmtk"
-                  alt=""
-                />
-                <p>
-                  I will participate in 2025 GMTK game jam. I previously
-                  participated in GMTK game jam in 2024, with the game
-                  <a href="">Box: the Power of Scaling</a>.
-                </p>
-              </article>
-            </li>
-          </ul>
-        </section>
-        -->
-
-        <section id="archive-org">
-          <hgroup>
-            <h1>Archive.org</h1>
-            <p>
-              my lists on
-              <a href="https://archive.org/details/@user_38779">archive.org</a>
-            </p>
-          </hgroup>
-          <link rel="stylesheet" href="styles/archive.css" />
-
-          <div class="archive-list-group">
-            <hgroup>
-              <h2>Table-top RPGs</h2>
-              <p>List of ttrpgs I find inspiring</p>
-            </hgroup>
-            <div
-              class="archive-list-container"
-              data-target-archive-list="users/@user_38779/lists/1"
-            >
-              Loading TTRPGs list...
-            </div>
-          </div>
-
-          <div class="archive-list-group">
-            <hgroup>
-              <h2>To Read</h2>
-              <p>List of graphic novels, regular novels and etc.</p>
-            </hgroup>
-            <div
-              class="archive-list-container"
-              data-target-archive-list="users/@user_38779/lists/2"
-            >
-              Loading Books list...
-            </div>
-          </div>
-
-          <script src="scripts/archive.js"></script>
-        </section>
-
-        <section id="projects">
-          <h3>Проекты</h3>
-          <nav>
-            <ul>
-              <li>
-                <a href="#">
-                  <figure>
-                    <img src="assets/box.png" alt="" width="150" height="100" />
-                    <figcaption>
-                      <hgroup>
-                        <h4>Box: The Power of Scaling</h4>
-                        <p>3D physics-bazed puzzle</p>
-                      </hgroup>
-                    </figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="#">
-                  <figure>
-                    <img src="assets/CMH.jpg" alt="" width="150" height="100" />
-                    <figcaption>
-                      <hgroup>
-                        <h4>Meat Horror Mansion</h4>
-                        <p>First person hide&seek horror</p>
-                      </hgroup>
-                    </figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="#">
-                  <figure>
-                    <img
-                      src="assets/parkour.jpg"
-                      alt=""
-                      width="150"
-                      height="100"
-                    />
-                    <figcaption>
-                      <hgroup>
-                        <h4>FUNK Parkour</h4>
-                        <p>grind-fiction 3D platformer</p>
-                      </hgroup>
-                    </figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="#">
-                  <figure>
-                    <img
-                      src="assets/space_rocks.png"
-                      alt=""
-                      width="150"
-                      height="100"
-                    />
-                    <figcaption>
-                      <hgroup>
-                        <h4>Space Rocks</h4>
-                        <p>Arcade game</p>
-                      </hgroup>
-                    </figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="#">
-                  <figure>
-                    <img
-                      src="assets/mtfb.jpg"
-                      alt=""
-                      width="150"
-                      height="100"
-                    />
-                    <figcaption>
-                      <hgroup>
-                        <h4>Minimalist Trans-Flat Brutalism</h4>
-                        <p>3D platformer egg simulator</p>
-                      </hgroup>
-                    </figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="#">
-                  <figure>
-                    <img
-                      src="assets/perpetual-bg.jpeg"
-                      alt=""
-                      width="150"
-                      height="100"
-                    />
-                    <figcaption>
-                      <hgroup>
-                        <h4>Cultist Simulator</h4>
-                        <p>immersive sim</p>
-                      </hgroup>
-                    </figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="#">
-                  <figure>
-                    <img
-                      src="assets/towers.jpg"
-                      alt=""
-                      width="150"
-                      height="100"
-                    />
-                    <figcaption>
-                      <hgroup>
-                        <h4>Psychotowers</h4>
-                        <p>roguelite tower-defense dating simulator</p>
-                      </hgroup>
-                    </figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="#">
-                  <figure>
-                    <img
-                      src="https://placehold.co/150x100/7d9e62/FFF?text=match3"
-                      alt=""
-                    />
-                    <figcaption>
-                      <hgroup>
-                        <h4>Psytiles</h4>
-                        <p>roguelike match3</p>
-                      </hgroup>
-                    </figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="#">
-                  <figure>
-                    <img
-                      src="https://placehold.co/150x100/eddf92/FFF?text=desert"
-                      alt=""
-                    />
-                    <figcaption>
-                      <hgroup>
-                        <h4>Desert</h4>
-                        <p>freerom racing game</p>
-                      </hgroup>
-                    </figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="#">
-                  <figure>
-                    <img
-                      src="https://placehold.co/150x100/161024/FFF?text=ingress"
-                      alt=""
-                    />
-                    <figcaption>
-                      <hgroup>
-                        <h4>Echo Ingress</h4>
-                        <p>fan rpg visual novel</p>
-                      </hgroup>
-                    </figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="#">
-                  <figure>
-                    <img
-                      src="https://placehold.co/150x100/c45454/FFF?text=ttrpg"
-                      alt=""
-                    />
-                    <figcaption>
-                      <hgroup>
-                        <h4>Small Town Mystery TTRPG</h4>
-                        <p>tabletop role playing game</p>
-                      </hgroup>
-                    </figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="#">
-                  <figure>
-                    <img
-                      src="https://placehold.co/150x100/663024/FFF?text=coffee"
-                      alt=""
-                    />
-                    <figcaption>
-                      <hgroup>
-                        <h4>Coffee</h4>
-                        <p>boardgame barista</p>
-                      </hgroup>
-                    </figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="#">
-                  <figure>
-                    <img
-                      src="https://placehold.co/150x100/060024/FFF?text=space3D"
-                      alt=""
-                    />
-                    <figcaption>
-                      <hgroup>
-                        <h4>Space3D</h4>
-                        <p>sequel to the space rocks</p>
-                      </hgroup>
-                    </figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="#">
-                  <figure>
-                    <img
-                      src="https://placehold.co/150x100/e88ec7/FFF?text=moba"
-                      alt=""
-                    />
-                    <figcaption>
-                      <hgroup>
-                        <h4>Title</h4>
-                        <p>game genre etc</p>
-                      </hgroup>
-                    </figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="#">
-                  <figure>
-                    <img
-                      src="https://placehold.co/150x100/e8ae77/FFF?text=lemon+grove"
-                      alt=""
-                    />
-                    <figcaption>
-                      <hgroup>
-                        <h4>Lemon Grove</h4>
-                        <p>JRPG about me and friends</p>
-                      </hgroup>
-                    </figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="#">
-                  <figure>
-                    <img
-                      src="https://placehold.co/150x100/51917d/FFF?text=shooter"
-                      alt=""
-                    />
-                    <figcaption>
-                      <hgroup>
-                        <h4>Title</h4>
-                        <p>game genre etc</p>
-                      </hgroup>
-                    </figcaption>
-                  </figure>
-                </a>
-              </li>
-            </ul>
-          </nav>
-
-          <div id="project-description">
-            <p>Project description generated here via JavaScript.</p>
-          </div>
-        </section>
-        <!-- TO DO FULL RELEASE
-        <section id="skills">
-          <h3>Skills</h3>
-          <ul>
-            <li>
-              <img
-                src="https://placehold.co/75x75/51917d/FFF?text=MND"
-                alt=""
-              />
-              <span> Mind </span>
-              <meter value="15" max="20"></meter>
-            </li>
-            <li>
-              <img
-                src="https://placehold.co/75x75/51917d/FFF?text=BDY"
-                alt=""
-              />
-              <span> Body </span>
-              <meter value="11" max="20"></meter>
-            </li>
-            <li>
-              <img
-                src="https://placehold.co/75x75/51917d/FFF?text=VCE"
-                alt=""
-              />
-              <span> Voice </span>
-              <meter value="14" max="20"></meter>
-            </li>
-          </ul>
-        </section>
-        <section id="trivia">
-          <h3>Trivia</h3>
-          <ul>
-            <li>I have a conjoined toe on my left foot.</li>
-            <li>Homosexuality</li>
-          </ul>
-        </section>
-        -->
-      </article>
-
-      <div class="blank"></div>
-
-      <form id="guestbookForm">
-        <input type="hidden" id="parent_id" value="" />
-
-        <div class="form-row">
-          <input
-            type="text"
-            id="name"
-            placeholder="Your Name *"
-            required
-            class="flex-1"
-          />
-          <input
-            type="url"
-            id="neocities"
-            placeholder="Your Neocities URL (https://...)"
-            class="flex-2"
-          />
-        </div>
-
-        <div class="form-row">
-          <input
-            type="url"
-            id="avatar_url"
-            placeholder="Custom Avatar URL"
-            class="flex-1"
-          />
-        </div>
-
-        <div class="form-row">
-          <input
-            type="text"
-            id="mood"
-            placeholder="Subtitle"
-            class="full-width"
-          />
-        </div>
-
-        <textarea
-          id="comment_content"
-          placeholder="Leave a comment... *"
-          required
-          class="full-width"
-        ></textarea>
-
-        <button type="submit" id="submitBtn">Post Comment</button>
-        <button type="button" id="cancelReplyBtn">Cancel Reply</button>
-        <p id="formStatus"></p>
-      </form>
-
-      <h3>What Visitors Said...</h3>
-      <button id="sortToggleBtn">Sort: Newest First</button>
-
-      <div id="commentsContainer">
-        <p>Loading comments...</p>
-      </div>
-
-      <!-- Link to the JavaScript file we will create next -->
-      <script src="scripts/comments.js"></script>
-
-      <!--
-      <script
-        src="https://giscus.app/client.js"
-        data-repo="Sp1cyP3pp3r/CoEIS-neocities"
-        data-repo-id="R_kgDOS4iy7A"
-        data-category="Announcements"
-        data-category-id="DIC_kwDOS4iy7M4C_A9B"
-        data-mapping="pathname"
-        data-strict="0"
-        data-reactions-enabled="1"
-        data-emit-metadata="0"
-        data-input-position="top"
-        data-theme="https://raw.githack.com/Sp1cyP3pp3r/CoEIS-neocities/refs/heads/main/public/styles/giscus.css"
-        data-lang="en"
-        data-loading="lazy"
-        crossorigin="anonymous"
-        async
-      ></script>
-      -->
-      <!-- https://rawcdn.githack.com/Sp1cyP3pp3r/CoEIS-neocities/refs/heads/main/public/src/giscus.css -->
-    </main>
     <aside>
-      <section id="timeline">
-        <hgroup>
-          <h2>Таймлайн</h2>
-          <p>всё важное — здесь:</p>
-        </hgroup>
-
-        <ul id="timeline-blocks">
-          <li>
-            <figure id="t-box">
-              <a href="projects/box">
-                <img src="assets/box.png" alt="" />
-              </a>
-              <figcaption>
-                <hgroup>
-                  <h3>Box: the Power of Scaling</h3>
-                  <p>Пространственная головоломка с коробками</p>
-                </hgroup>
-                <nav>
-                  <ul>
-                    <li>
-                      <a href="https://sp1cyp3pp3r.itch.io/">
-                        Download
-                        <i class="fa-brands fa-itch-io"></i>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="https://github.com/Sp1cyP3pp3r">
-                        Source
-                        <i class="fa-brands fa-github"></i>
-                      </a>
-                    </li>
-                  </ul>
-                </nav>
-                <time datetime="2024-08-20"> 20 aug 24 </time>
-              </figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <a href="projects/cmh">
-                <img src="assets/CMH.jpg" alt="" />
-              </a>
-              <figcaption>
-                <hgroup>
-                  <h3>Meat Horror Mansion</h3>
-                  <p>Вы опоздали на званный ужин, но он только начинается</p>
-                </hgroup>
-                <nav>
-                  <ul>
-                    <li>
-                      <a href="">
-                        Download
-                        <i class="fa-brands fa-itch-io"></i>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="">
-                        Source
-                        <i class="fa-brands fa-github"></i>
-                      </a>
-                    </li>
-                  </ul>
-                </nav>
-                <time datetime="2024-08-20"> 20 aug 24 </time>
-                <address>
-                  art by
-                  <a href="https://t.me/mamamammmaaa">Volodiiiya</a>
-                </address>
-              </figcaption>
-            </figure>
-          </li>
-
-          <li>
-            <figure>
-              <a href="projects/funkpop">
-                <img
-                  src="https://placehold.co/250x200/ded173/FFF?text=parkour"
-                  alt=""
-                />
-              </a>
-              <figcaption>
-                <hgroup>
-                  <h3>Funk Pop Parkour</h3>
-                  <p>A parkour game</p>
-                </hgroup>
-                <nav>
-                  <ul>
-                    <li>
-                      <a href="">
-                        Download
-                        <i class="fa-brands fa-itch-io"></i>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="">
-                        Source
-                        <i class="fa-brands fa-github"></i>
-                      </a>
-                    </li>
-                  </ul>
-                </nav>
-                <time datetime="2024-08-20"> 20 aug 24 </time>
-              </figcaption>
-            </figure>
-          </li>
-
-          <li>
-            <figure>
-              <a href="projects/psytowers">
-                <img
-                  src="https://placehold.co/250x200/63c3d2/FFF?text=towers"
-                  alt=""
-                />
-              </a>
-              <figcaption>
-                <hgroup>
-                  <h3>Psychotower</h3>
-                  <p>Roguelike tower-defense</p>
-                </hgroup>
-                <nav>
-                  <ul>
-                    <li>
-                      <a href="">
-                        Download
-                        <i class="fa-brands fa-itch-io"></i>
-                      </a>
-                    </li>
-                    <li>
-                      <a href="">
-                        Source
-                        <i class="fa-brands fa-github"></i>
-                      </a>
-                    </li>
-                  </ul>
-                </nav>
-                <time datetime="2024-08-20"> 20 aug 24 </time>
-              </figcaption>
-            </figure>
-          </li>
-        </ul>
-      </section>
-      <section id="aside-projects">
-        <details>
-          <summary>
-            <h2>Projects</h2>
-          </summary>
-          <nav>
-            <ul>
-              <li>
-                <a href="">
-                  <figure>
-                    <img
-                      src="https://placehold.co/70x50/fa5c5c/FFF?text=Box"
-                      alt=""
-                    />
-                    <figcaption>Box: the Power of Scaling</figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="">
-                  <figure>
-                    <img
-                      src="https://placehold.co/70x50/fa5c5c/FFF?text=Box"
-                      alt=""
-                    />
-                    <figcaption>Box: the Power of Scaling</figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="">
-                  <figure>
-                    <img
-                      src="https://placehold.co/70x50/fa5c5c/FFF?text=Box"
-                      alt=""
-                    />
-                    <figcaption>Box: the Power of Scaling</figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="">
-                  <figure>
-                    <img
-                      src="https://placehold.co/70x50/fa5c5c/FFF?text=Box"
-                      alt=""
-                    />
-                    <figcaption>Box: the Power of Scaling</figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="">
-                  <figure>
-                    <img
-                      src="https://placehold.co/70x50/fa5c5c/FFF?text=Box"
-                      alt=""
-                    />
-                    <figcaption>Box: the Power of Scaling</figcaption>
-                  </figure>
-                </a>
-              </li>
-              <li>
-                <a href="">
-                  <figure>
-                    <img
-                      src="https://placehold.co/70x50/fa5c5c/FFF?text=Box"
-                      alt=""
-                    />
-                    <figcaption>Box: the Power of Scaling</figcaption>
-                  </figure>
-                </a>
-              </li>
-            </ul>
-          </nav>
-        </details>
-      </section>
-    </aside>
-    <footer>
-      <section id="webrings">
-        <nav>
+      <details open class="timeline-container">
+        <summary>
+          <h2>
+            <span> Interims </span>
+          </h2>
+        </summary>
+        <div class="timeline-contents">
           <ul>
-            <li class="webring-item-list" id="css-joy-webring">
-              <hgroup>
-                <h2>CSS JOY Webring</h2>
-              </hgroup>
-              <nav>
-                <ul>
+            <li>
+              <article
+                style="
+                  --bg-image: url(&quot;https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/UCP_pattern.svg/960px-UCP_pattern.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail&quot;);
+                  --countdown-bg: #4c5541;
+                  --countdown-bg-days: #132115;
+                "
+                data-bg-size="cover"
+                data-bg-color="teal"
+                data-color="#fff"
+              >
+                <h3>Nikita's demob</h3>
+                <div class="countdown" data-date="01 06 2027"></div>
+                <p><a href="#">Nikita</a> will get demobilized 1st of June.</p>
+              </article>
+            </li>
+            <li>
+              <article
+                data-color="#0a0e20"
+                data-link-color="color-mix(in oklab, var(--color), var(--clr-tool) 75%)"
+                data-bg-color="#8ad4e5"
+              >
+                <a href="https://itch.io/jam/gmtk-2024/rate/2915553">
+                  <h3>Box: The Power of Scaling</h3>
+                  <img
+                    src="assets/box.png"
+                    alt="screenshot of a 3D game with a gun and boxes"
+                  />
+                </a>
+                <p>
+                  Game for
+                  <a href="https://itch.io/jam/gmtk-2024">GMTK2024</a>
+                  gamejam. Made in 96 hours with Godot.
+                </p>
+                <ul class="aside-links button-links">
                   <li>
                     <a
-                      href="https://webri.ng/webring/cssjoy/previous?via=https://sp1cyp3pp3r.neocities.org"
-                      >◀ Previous</a
+                      href="https://sp1cyp3pp3r.itch.io/box-the-power-of-scaling"
                     >
+                      Download
+                    </a>
                   </li>
                   <li>
-                    <a
-                      href="https://webri.ng/webring/cssjoy/random?via=https://sp1cyp3pp3r.neocities.org"
-                      >Random</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      href="https://webri.ng/webring/cssjoy/next?via=https://sp1cyp3pp3r.neocities.org"
-                      >Next ▶</a
-                    >
+                    <a href="https://github.com/Sp1cyP3pp3r/gmtk2024">
+                      Source
+                    </a>
                   </li>
                 </ul>
-              </nav>
+              </article>
             </li>
           </ul>
-        </nav>
-      </section>
-      <section id="contacts">
-        <h2>Socials</h2>
-
-        <nav>
-          <ul>
-            <li>
-              <a href="https://www.vk.ru/ostp4k">
-                <img src="assets/socials/vk.svg" />
-              </a>
-            </li>
-            <li>
-              <a href="https://www.reddit.com/user/Sp1cyP3pp3r/">
-                <img src="assets/socials/reddit.svg" />
-              </a>
-            </li>
-            <li>
-              <a href="https://t.me/Sp1cyP3pp3r">
-                <img src="assets/socials/tg.svg" />
-              </a>
-            </li>
-          </ul>
-        </nav>
-      </section>
-
-      <section id="license">
-        <h2 hidden="until-found">Contribution & Attribution</h2>
-        <small>
-          <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en">
-            CC BY-NC 4.0
-          </a>
-        </small>
-      </section>
-    </footer>
-
-    <!-- SVG FILTER -->
-    <svg
-      width="5000"
-      height="5000"
-      aria-hidden="true"
-      class="svg-filter"
-      hidden
-    >
-      <filter
-        id="filter-frosted-glass"
-        color-interpolation-filters="linearRGB"
-        filterUnits="objectBoundingBox"
-        primitiveUnits="userSpaceOnUse"
-      >
-        <feTurbulence
-          type="turbulence"
-          baseFrequency="0.056 0.09"
-          numOctaves="3"
-          seed="10"
-          stitchTiles="stitch"
-          x="0%"
-          y="0%"
-          width="120%"
-          height="120%"
-          result="turbulence"
-        />
-        <feTurbulence
-          type="turbulence"
-          baseFrequency="0.06 0.119"
-          numOctaves="2"
-          seed="7"
-          stitchTiles="stitch"
-          x="0%"
-          y="0%"
-          width="100%"
-          height="100%"
-          result="turbulence1"
-        />
-        <feDisplacementMap
-          in="turbulence1"
-          in2="turbulence"
-          scale="25"
-          xChannelSelector="R"
-          yChannelSelector="B"
-          x="0%"
-          y="0%"
-          width="100%"
-          height="100%"
-          result="displacementMap"
-        />
-        <feDisplacementMap
-          in="SourceGraphic"
-          in2="displacementMap"
-          scale="12"
-          xChannelSelector="R"
-          yChannelSelector="G"
-          x="0%"
-          y="0%"
-          width="100%"
-          height="100%"
-          result="displacementMap1"
-        />
-        <feDisplacementMap
-          in="displacementMap"
-          in2="displacementMap1"
-          scale="15"
-          xChannelSelector="B"
-          yChannelSelector="R"
-          x="0%"
-          y="0%"
-          width="100%"
-          height="100%"
-          result="displacementMap2"
-        />
-        <feDisplacementMap
-          in="SourceGraphic"
-          in2="displacementMap2"
-          scale="20"
-          xChannelSelector="B"
-          yChannelSelector="B"
-          x="0%"
-          y="0%"
-          width="100%"
-          height="100%"
-          result="displacementMap3"
-        />
-      </filter>
-    </svg>
+        </div>
+      </details>
+    </aside>
+    <main></main>
+    <footer></footer>
   </body>
 </html>

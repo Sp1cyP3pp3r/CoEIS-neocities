@@ -1,16 +1,35 @@
+
+// Add data-current to <a> with the link to current document
 $(function() {
-    const $window = $(window), $aside = $('aside'), scrollFactor = 0.4;
+  function normalizeUrl(url) {
+    return url
+      .split('#')[0]                    // Remove hash fragments
+      .split('?')[0]                    // Remove query parameters
+      .replace(/\/index\.html?$/i, '')  // Remove /index.html
+      .replace(/\/$/, '');              // Remove trailing slash
+  }
 
-    $window.on('wheel', function(e) {
-        const delta = e.originalEvent.deltaY;
-        let target = null;
+  const currentUrl = normalizeUrl(window.location.href);
 
-        const winTop = $window.scrollTop(), winBottom = winTop + $window.height(), docHeight = $(document).height();
-        const asideTop = $aside.scrollTop(), asideBottom = asideTop + $aside.outerHeight(), asideHeight = $aside[0].scrollHeight;
+  $('a').each(function() {
+    if (!this.href || this.protocol.startsWith('javascript')) return;
 
-        if (delta > 0) target = (winBottom >= docHeight - 1) ? $aside : (asideBottom >= asideHeight - 1) ? $window : null;
-        else if (delta < 0) target = (winTop <= 0) ? $aside : (asideTop <= 0) ? $window : null;
+    if (normalizeUrl(this.href) === currentUrl) {
+      $(this).attr('data-current', '');
+    }
+  });
+});
 
-        if (target) e.preventDefault(), target.scrollTop(target.scrollTop() + delta * scrollFactor);
-    });
+// Countdown
+$(function() {
+  $(".countdown").each(function() {
+    const $el = $(this);
+    const [day, month, year] = $el.data("date").split(" ");
+    const target = new Date(year, month - 1, day).getTime();
+
+    const diff = target - Date.now();
+    const days = Math.ceil(diff / 86400000);
+
+    $el.html(days > 0 ? `<span class="countdown-days">${days}</span><span class="countdown-text">Days left</span>` : "<span class='countdown-text'>You're out of Time</span>");
+  });
 });
